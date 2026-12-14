@@ -1,0 +1,14 @@
+.env
+.env.*
+.git
+.venv
+venv
+__pycache__
+*.py[cod]
+data
+tests
+.agents
+.codex
+.vscode
+.idea
+.DS_Store

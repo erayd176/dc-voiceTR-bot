@@ -1,0 +1,28 @@
+# Secrets & local config
+.env
+.env.*
+!.env.example
+
+# Python / virtualenv / caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Local runtime data (recordings, transcripts, DB, downloaded models)
+data/*.sqlite3
+data/*.sqlite3-*
+data/sessions/*
+!data/sessions/.gitkeep
+data/models/*
+!data/models/.gitkeep
+*.wav
+
+# Editor / local tooling
+.DS_Store
+.vscode/
+.idea/
+.agents/
+.codex/
